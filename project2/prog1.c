@@ -6,6 +6,7 @@ void main()
     char grade;
 
     printf("Enter your score: ");
+    scanf("%f",&marks);
 
     if(scanf("%f",&marks)!=1)
     {
