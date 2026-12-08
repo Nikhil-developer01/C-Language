@@ -13,8 +13,8 @@ void main()
 
     do
     {
-        first = number % 10; //384%10=38.4 38.4%10=3.84,3.84%10=0
-        number = number / 10; // 384/10 = 38.4,38.4/10=3.84/10=0
+        first = number % 10; //384%10=38.4 38.4%10=3.84,3.84%10=3
+        number = number / 10; // 384/10 = 38.4,38.4/10=3.84,3.84/10=0
     }while(number > 0); //until number value is greater then zero the loop is continue.
 
     sum = first + last; 
