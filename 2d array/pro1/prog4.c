@@ -1,3 +1,5 @@
+//WAP to print the multiplication table of each array element.
+
 #include<stdio.h>
 
 void main()
