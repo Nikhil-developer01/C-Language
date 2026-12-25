@@ -1,3 +1,4 @@
+// WAP to find the average of the 2D array.
 #include<stdio.h>
 
 void main()
