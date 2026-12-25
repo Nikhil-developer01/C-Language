@@ -1,3 +1,5 @@
+//WAP to find the sum of a 2D array.
+
 #include<stdio.h>
 
 void main()
